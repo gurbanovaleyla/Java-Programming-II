@@ -1,0 +1,4 @@
+computer:tietokone
+alla oleva:below
+apina:monkey
+beer:olut
